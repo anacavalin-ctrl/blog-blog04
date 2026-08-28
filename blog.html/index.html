@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog de Tecnologia da Ana Clara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="btn-tema" onclick="alternarTema()">☀️ Modo Escuro</button>
+
+    <h1>Blog de Tecnologia</h1>
+    <p class="autor">Escrito por: Ana Clara | 15 anos | Escola José Alfredo</p>
+
+    <div class="container-colunas">
+
+        <div class="card">
+            <h2>Inteligência Artificial</h2>
+            <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?w=400" alt="Robô e IA">
+            <p>A inteligência artificial está presente nos celulares, carros e pesquisas escolares.</p>
+            <div class="reacoes">
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Smartphones</h2>
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Smartphone">
+            <p>Os celulares viraram computadores de bolso essenciais para estudar e se comunicar.</p>
+            <div class="reacoes">
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Jogos Eletrônicos</h2>
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400" alt="Gamer">
+            <p>Os games usam tecnologias avançadas de gráfico e som para criar mundos incríveis.</p>
+            <div class="reacoes">
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Redes Sociais</h2>
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=400" alt="Redes Sociais">
+            <p>Conectam pessoas do mundo todo, facilitando a troca de ideias e conhecimento.</p>
+            <div class="reacoes">
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
